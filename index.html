@@ -1,1 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lighting Lifter | 사다리 없이, 버튼 하나로</title>
+<meta name="description" content="체육관, 공장, 창고의 높은 조명을 버튼 하나로 내리고 올리는 라이팅 리프터. 안전하고 간편한 유지보수를 경험해보세요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header class="site-header" id="header">
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-dot" aria-hidden="true"></span>
+      LIGHTING <span class="logo-accent">LIFTER</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#problem">이런 고민</a>
+      <a href="#how">작동원리</a>
+      <a href="#cases">적용사례</a>
+      <a href="#benefits">이런 점이 좋아요</a>
+      <a href="#contact">문의</a>
+    </nav>
+
+    <a href="#contact" class="btn btn--signal header-cta">무료 견적 문의</a>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="메뉴 열기" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">LIGHTING LIFTER <span class="eyebrow-line"></span> HEIGHT SOLUTION</p>
+        <h1 class="hero-title">
+          전구 하나 갈려고,<br>
+          <span class="hero-title--accent">사다리까지</span> 타야 할까요?
+        </h1>
+        <p class="hero-desc">
+          라이팅 리프터 하나면 버튼 한 번에 조명이 눈높이까지 내려옵니다.<br class="br-desktop">
+          체육관, 공장, 창고 어디든 — 안전하고 간단하게 유지보수하세요.
+        </p>
+        <div class="hero-actions">
+          <a href="#how" class="btn btn--signal">작동원리 보기</a>
+          <a href="#contact" class="btn btn--text">견적 문의하기 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <p class="drag-hint" id="drag-hint">직접 내려보세요 <span aria-hidden="true">↓</span></p>
+        <div class="lift-demo" id="lift-demo">
+          <div class="lift-track" id="lift-track">
+            <div class="lift-ceiling-label">12m · 설치 위치</div>
+            <div class="lift-rail"></div>
+            <button class="lift-handle" id="lift-handle" aria-label="조명 높이 드래그로 조절해보기">
+              <svg viewBox="0 0 48 48" class="lamp-icon" aria-hidden="true">
+                <path d="M24 4 L40 20 L32 20 L32 34 Q24 40 16 34 L16 20 L8 20 Z" fill="currentColor"/>
+                <circle cx="24" cy="22" r="6" fill="#10151C" opacity="0.35"/>
+              </svg>
+            </button>
+            <div class="lift-floor-label">1.5m · 작업 위치</div>
+          </div>
+          <div class="lift-readout">
+            <span class="lift-height" id="lift-height">12.0</span><span class="lift-unit">m</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM ============ -->
+  <section class="section" id="problem">
+    <div class="section-inner">
+      <p class="eyebrow eyebrow--light">이런 경험, 다들 있으시죠?</p>
+      <h2 class="section-title">조명 하나 갈려고<br>일이 이렇게까지 커질 일인가요.</h2>
+
+      <div class="problem-grid">
+        <article class="problem-card">
+          <span class="problem-emoji" aria-hidden="true">🪜</span>
+          <p class="problem-text">사다리 맨 위 칸에 올라서서<br>아슬아슬했던 그 순간</p>
+        </article>
+        <article class="problem-card">
+          <span class="problem-emoji" aria-hidden="true">🚧</span>
+          <p class="problem-text">전구 하나 갈려고 부른 고소작업차,<br>견적서 보고 놀란 적</p>
+        </article>
+        <article class="problem-card">
+          <span class="problem-emoji" aria-hidden="true">⏸️</span>
+          <p class="problem-text">조명 점검일마다<br>라인이나 수업이 멈췄던 하루</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section section--dark" id="how">
+    <div class="section-inner">
+      <p class="eyebrow">작동원리는 정말 간단합니다</p>
+      <h2 class="section-title">3단계면 끝, 그게 전부예요.</h2>
+
+      <div class="step-grid">
+        <article class="step-card">
+          <span class="step-num">01</span>
+          <h3 class="step-title">버튼을 누르면</h3>
+          <p class="step-desc">리모컨이나 벽 스위치로 하강 시작. 별도 도구가 필요 없습니다.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">02</span>
+          <h3 class="step-title">눈높이까지 내려옵니다</h3>
+          <p class="step-desc">사다리 없이 손이 닿는 높이(약 1.5m)까지 안전하게 하강합니다.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">03</span>
+          <h3 class="step-title">교체 후 다시 버튼</h3>
+          <p class="step-desc">전구·부품 교체가 끝나면 버튼 한 번에 원래 높이로 자동 복귀합니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CASES ============ -->
+  <section class="section" id="cases">
+    <div class="section-inner">
+      <p class="eyebrow eyebrow--light">어디에 쓰이나요</p>
+      <h2 class="section-title">체육관, 공장, 창고 —<br>현장은 달라도 고민은 같습니다.</h2>
+
+      <div class="case-grid">
+        <article class="case-card">
+          <span class="case-tag">체육관 · 강당</span>
+          <p class="case-desc">10m가 넘는 천장, 매년 반복되던 조명 교체를 이제 관리인 혼자서도 안전하게 처리합니다.</p>
+        </article>
+        <article class="case-card">
+          <span class="case-tag">공장 · 생산라인</span>
+          <p class="case-desc">라인을 멈추지 않고도 고소작업대 대여 없이 빠르게 조명을 점검·교체할 수 있습니다.</p>
+        </article>
+        <article class="case-card">
+          <span class="case-tag">물류창고</span>
+          <p class="case-desc">넓은 창고 곳곳의 고소 조명을 정기 점검 일정에 맞춰 자체적으로 유지보수합니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BENEFITS + STATS ============ -->
+  <section class="section section--paper" id="benefits">
+    <div class="section-inner">
+      <p class="eyebrow eyebrow--light">이런 점이 좋아요</p>
+      <h2 class="section-title">안전은 기본,<br>시간과 비용까지 아낍니다.</h2>
+
+      <div class="benefit-grid">
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">🛟</span>
+          <h3 class="benefit-title">안전 제일</h3>
+          <p class="benefit-desc">사다리, 고소작업대 없이 지상에서 모든 작업이 끝납니다.</p>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">⏱️</span>
+          <h3 class="benefit-title">몇 분이면 끝</h3>
+          <p class="benefit-desc">승강 → 교체 → 복귀까지 전 과정이 5분 이내로 마무리됩니다.</p>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">💸</span>
+          <h3 class="benefit-title">비용 절감</h3>
+          <p class="benefit-desc">매번 장비를 대여하거나 외부 인력을 부를 필요가 없어집니다.</p>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">🔧</span>
+          <h3 class="benefit-title">간단한 설치</h3>
+          <p class="benefit-desc">기존에 쓰던 등기구를 그대로 살려 리프터에 장착할 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-item">
+          <span class="stat-number" data-count="320" data-suffix="+">0</span>
+          <span class="stat-label">설치 현장</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="5" data-suffix="분">0</span>
+          <span class="stat-label">평균 작업 소요시간</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="98" data-suffix="%">0</span>
+          <span class="stat-label">재문의·추천 고객 비율</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--dark contact" id="contact">
+    <div class="section-inner">
+      <p class="eyebrow">마지막으로 딱 하나만 여쭤볼게요</p>
+      <h2 class="section-title">지금 현장에도<br>설치할 수 있을까요?</h2>
+      <p class="section-lead">
+        현장 사진 한 장만 보내주셔도 대략적인 설치 가능 여부와 견적을
+        빠르게 안내해 드릴 수 있어요. 부담 없이 편하게 남겨주세요.
+      </p>
+
+      <div class="contact-panel">
+        <div class="contact-info">
+          <div class="contact-row">
+            <span class="contact-label">담당</span>
+            <span class="contact-value">Lighting Lifter 파트너 김민준</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">전화</span>
+            <span class="contact-value">010-0000-0000</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">이메일</span>
+            <span class="contact-value">minjun@lightinglifter-partner.co.kr</span>
+          </div>
+          <p class="contact-note">※ 담당자명, 연락처는 예시입니다. 실제 정보로 바꿔서 사용하세요.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label for="f-name">이름</label>
+            <input type="text" id="f-name" name="name" required placeholder="홍길동">
+          </div>
+          <div class="form-row">
+            <label for="f-phone">연락처</label>
+            <input type="tel" id="f-phone" name="phone" required placeholder="010-0000-0000">
+          </div>
+          <div class="form-row">
+            <label for="f-site">현장 유형</label>
+            <select id="f-site" name="site">
+              <option value="gym">체육관 · 강당</option>
+              <option value="factory">공장 · 생산라인</option>
+              <option value="warehouse">물류창고</option>
+              <option value="etc">기타</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="f-message">문의 내용</label>
+            <textarea id="f-message" name="message" rows="3" placeholder="천장 높이, 조명 개수 등을 알려주시면 더 정확히 안내해드려요."></textarea>
+          </div>
+          <button type="submit" class="btn btn--signal form-submit">무료 견적 요청하기</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <span class="logo logo--sm">LIGHTING <span class="logo-accent">LIFTER</span></span>
+    <p class="footer-copy">© 2026 Lighting Lifter 공식 파트너. 회사명·연락처는 예시입니다.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
